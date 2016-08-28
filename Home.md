@@ -15,3 +15,6 @@ inserted Gist code into CKEditor.
 
 web browser shows the syntax highlighted gist codes.
 ![code shown web browser](http://cfile8.uf.tistory.com/image/2551AE3C57C2E49A284DF4)
+
+in order to modify gist id, click right mouse, modify id and the click ok button. 
+![edit](http://cfile6.uf.tistory.com/image/232AB04657C2F85C28A999)
